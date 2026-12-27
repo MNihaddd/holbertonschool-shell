@@ -18,3 +18,4 @@
 17-hidethisword: displays lines of /etc/passwd that do not contain bin
 18-letteronly: displays lines of /etc/ssh/sshd_config starting with a letter
 19-AZ: replaces all A and c characters from input with Z and e
+20-hiago: removes all letters c and C from input
